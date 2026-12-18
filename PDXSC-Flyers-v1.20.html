@@ -240,7 +240,7 @@ if(originalFlyer)vals.forEach((t,i)=>{
  if(t)face(i===5&&a===0?'•••• '+t:t,'DataFace',323,y,686,32,'white',false)
 })
 else vals.forEach((t,i)=>{let y=852+i*68.5;box(22,y,1036,65,'#040708');g.save();g.beginPath();g.moveTo(22,y);g.lineTo(297,y);g.lineTo(271,y+65);g.lineTo(22,y+65);g.clip();box(22,y,275,65,grad(22,y,275,0,'#07151e','#267890'));g.restore();face(labels[i],'LabelFace',53,y+33,205,37,'white',false);face(t||'—','DataFace',314,y+33,725,34,'white',false)})
-$('caption').value=[rec?'✅ RECOVERED':'🚨 ACTIVE STOLEN 🚨','',vals.slice(0,3).join(' ').trim(),...vals.slice(3).map((x,i)=>x?labels[i+3]+': '+x:'').filter(Boolean),valid&&d?'Plate style: '+d:'',rec?'Thank you for sharing!\n#PDXStolenCars':"If you see this vehicle, please call it in,\nthen message us here on Instagram or\nemail pdxscportland@gmail.com"].join('\n')
+$('caption').value=[rec?'✅ RECOVERED':'🚨 ACTIVE STOLEN 🚨','',vals.slice(0,3).join(' ').trim(),...vals.slice(3).map((x,i)=>x?labels[i+3]+': '+x:'').filter(Boolean),valid&&d?'Plate style: '+d:'',rec?'Thank you for sharing!\n#PDXStolenCars':"If you see this vehicle, please call it in,\nthen message us here on Instagram or\nemail pdxscportland@gmail.com\n\nUnauthorized duplication prohibited, please share this original post"].join('\n')
 }
 
 let epoch=0
